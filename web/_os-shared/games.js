@@ -7,7 +7,6 @@ window.OS_GAMES = [
   { id: 'cubes', dir: 'minecraft_clone_3d_1', title: 'Кубический мир', colors: ['#7ccf5a', '#3e8a2f'], glyph: 'cube' },
   { id: 'blox', dir: 'roblox-mini', title: 'Блоксити', colors: ['#5aa9ff', '#2a5bd7'], glyph: 'figure' },
   { id: 'perimeter', dir: 'fps_1', title: 'Операция: Периметр', colors: ['#8a9199', '#3b4148'], glyph: 'sight' },
-  { id: 'drift', dir: 'horizon_drift_offline', title: 'Horizon Drift', colors: ['#ff8a4c', '#d6336c'], glyph: 'car' },
   { id: 'dino', dir: 'dino', title: 'Дино-бег', colors: ['#d9d9d9', '#8f8f8f'], glyph: 'dino' },
   { id: 'jumper', dir: 'mario', title: 'Прыг-скок', colors: ['#ff6b5a', '#c0392b'], glyph: 'star' },
   { id: 'jungle', dir: 'jungle-strike', title: 'Огненные джунгли', colors: ['#6fcf7f', '#1e7a3c'], glyph: 'leaf' },

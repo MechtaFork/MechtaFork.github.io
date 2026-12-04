@@ -22,7 +22,7 @@ The interface of all projects is in Russian.
 ## Hub
 
 Twelve games in one window: Cube World, Blockcity, Operation: Perimeter, Dino Run,
-Hop-Skip (a platformer), Horizon Drift, Fire Jungle, Space Shooter, Blocks, Sudoku, Flappy Wings
+Hop-Skip (a platformer), Fire Jungle, Space Shooter, Blocks, Sudoku, Flappy Wings
 («Летучая птичка», a fly-between-the-columns game) and RailRunner («Бег по рельсам»). All games are fan
 concepts and are not affiliated with any rights holders.
 
@@ -180,7 +180,6 @@ and [docs/audit/apps.md](docs/audit/apps.md). Scores are after the fixes.
 |---|---|---|---|
 | `tetris` | Blocks: falling pieces by the classic rules, with hold and T-spins | 12 | 9 / 9 / 4 |
 | `sudoku` | Sudoku with a solver, hints, pause and records per level | 11 | 8 / 9 / 5 |
-| `horizon_drift_offline` | Horizon Drift: 3D racing and drifting, career, 8 cars and 8 tracks, free roam on 4 maps, car damage; rivals are driven by the AiRacer neural network (it sees only what a driver sees), "New track" from a code - a generator checked by the bot and the network | 118 + 11 in node | 8 / 7 / 7 |
 | `space_shooter` | Space Shooter: waves of enemies and asteroids, power-ups, record | 12 | 8 / 7 / 5 |
 | `mario` | Hop-Skip: a two-level platformer with its own hero | 13 | 7 / 8 / 5 |
 | `jungle-strike` | Fire Jungle: a run-and-gun arcade with a boss | 11 | 7 / 7 / 6 |
@@ -232,7 +231,7 @@ They sit next to the pages unchanged, each with its licence text.
 
 | Library | Where | Licence |
 |---|---|---|
-| three.js r149 | `web/{fps_1,horizon_drift_offline,minecraft_clone_3d_1,roblox-mini}/vendor/` | MIT |
+| three.js r149 | `web/{fps_1,minecraft_clone_3d_1,roblox-mini}/vendor/` | MIT |
 | CodeMirror 5.65.21 | `web/python_ide/vendor/codemirror/` | MIT |
 | Pyodide 0.29.5 (Python 3.13.2) | `web/python_ide/vendor/pyodide/` (also used by `web/compiler`) | MPL-2.0; Python standard library: PSF |
 | YoWASP Clang 22 (Clang, LLD, wasi-libc, libc++) | `web/compiler/vendor/clang/` | Apache-2.0 WITH LLVM-exception; wasi-libc: Apache-2.0/MIT; YoWASP: ISC |

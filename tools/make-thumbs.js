@@ -44,7 +44,6 @@ const PLAY = {
   ios_calculator: { noStart: true, hold: [], wait: 500, type: '"12*7+3="' },
   mario: { hold: ['ArrowRight'], wait: 1800 },
   jungle_strike: { hold: ['ArrowRight'], wait: 1500 },
-  horizon_drift_offline: { buttons: [/Свободная езда/, /поехать/i], hold: ['ArrowUp'], wait: 5000, noStart: true },
   space_shooter: { hold: [], wait: 5000, mouse: true },
   // «Кубический мир»: сразу в мир (без меню), снимок, когда построились куски вокруг
   minecraft_clone_3d_1: { query: 'seed=2026&mode=creative', hold: [], wait: 2500, ready: '() => window.__voxel && __voxel.state === "play"', noStart: true,

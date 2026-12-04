@@ -82,24 +82,12 @@ test('переходы: своя папка остаётся, http(s) - нару
 // --- каталог игр ---
 
 test('одиннадцать игр владельца, у каждой есть страница, описание и картинка карточки', () => {
-  assert.deepEqual(Games.IDS, ['minecraft_clone_3d_1', 'roblox-mini', 'fps_1', 'dino', 'mario', 'horizon_drift_offline', 'jungle-strike', 'space_shooter', 'tetris', 'sudoku', 'flappy-wings', 'rail-runner']);
+  assert.deepEqual(Games.IDS, ['minecraft_clone_3d_1', 'roblox-mini', 'fps_1', 'dino', 'mario', 'jungle-strike', 'space_shooter', 'tetris', 'sudoku', 'flappy-wings', 'rail-runner']);
   for (const g of Games.catalog(ROOT)) {
     assert.ok(fs.existsSync(g.page), g.page);
     assert.ok(g.name && g.desc, g.id);
     assert.ok(fs.existsSync(path.join(ROOT, 'app', 'assets', 'thumbs', g.id + '.jpg')), 'нет картинки ' + g.id);
   }
-});
-
-// Ревью 17.10: карточка Horizon Drift с 1.0 обещала «три трассы и три режима», а в игре давно 8 трасс, карьера,
-// свободная езда и (с 1.2.0) новые трассы по коду. Число трасс в описании - из данных самой игры.
-test('описание карточки Horizon Drift не отстаёт от игры: число трасс из её данных, карьера, новые трассы', () => {
-  const D = require('../../web/horizon_drift_offline/js/data.js');
-  const g = DATA.GAMES.find((x) => x.id === 'horizon_drift_offline');
-  const m = g.desc.match(/(\d+) трасс/);
-  assert.ok(m, 'в описании нет числа трасс: ' + g.desc);
-  assert.equal(+m[1], D.TRACKS.length, g.desc);
-  assert.match(g.desc, /карьер/i);
-  assert.match(g.desc, /по коду/);
 });
 
 test('таблица игр одна: приложение читает web/_shared/games-data.js', () => {

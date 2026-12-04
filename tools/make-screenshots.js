@@ -63,25 +63,25 @@ async function composite(app, shell, id) {
     await size(1280, 800);
     await programs('app-programs.png');
 
-    // Игра во вкладке: «Horizon Drift» (с 1.1.0 открывается главным меню - кадр меню).
-    for (const id of ['dino', 'mario', 'horizon_drift_offline']) {
+    // Игра во вкладке: «Бег по рельсам».
+    for (const id of ['dino', 'mario', 'rail-runner']) {
       await H.press(app, 'shell', 'T', ['control']);
       await shell.click(`.card[data-id="${id}"]`);
       await H.gameLoaded(app, id);
     }
     await sleep(800);
     await sleep(1500);
-    save('app-game.png', await composite(app, shell, 'horizon_drift_offline'));
+    save('app-game.png', await composite(app, shell, 'rail-runner'));
 
     // Вопрос F5 поверх снимка игры.
-    await H.press(app, 'horizon_drift_offline', 'F5');
+    await H.press(app, 'rail-runner', 'F5');
     await shell.waitForSelector('#modal:not([hidden])');
     await sleep(400);
     save('app-question.png', await shell.screenshot());
     await shell.click('#modal .cancel');
 
     // Настройки на домашнем экране.
-    await H.press(app, 'horizon_drift_offline', 'T', ['control']);
+    await H.press(app, 'rail-runner', 'T', ['control']);
     await shell.click('#gear');
     await sleep(400);
     save('app-settings.png', await shell.screenshot());

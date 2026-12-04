@@ -20,7 +20,7 @@ Windows - в [выпусках](https://github.com/ALEXalesha/ALEXalesha.github.
 ## «Хаб»
 
 Двенадцать игр в одном окне: «Кубический мир», «Блоксити», «Операция: Периметр», «Дино-бег»,
-«Прыг-скок», «Horizon Drift», «Огненные джунгли», «Космический стрелок», «Блоки», «Судоку»,
+«Прыг-скок», «Огненные джунгли», «Космический стрелок», «Блоки», «Судоку»,
 «Летучая птичка» (Flappy Wings, «пролети между колоннами») и «Бег по рельсам» (RailRunner).
 Все игры -
 фан-концепты и не связаны с правообладателями.
@@ -180,7 +180,6 @@ python -m pytest tests/py # программы py/ (183)
 |---|---|---|---|
 | `tetris` | «Блоки»: падающие фигуры по правилам серии, с запасом и T-вращениями | 12 | 9 / 9 / 4 |
 | `sudoku` | Судоку с решателем, подсказками, паузой и рекордами по уровням | 11 | 8 / 9 / 5 |
-| `horizon_drift_offline` | Horizon Drift: 3D-гонки и дрифт, карьера, 8 машин и 8 трасс, свободная езда по 4 картам, повреждения; соперников ведёт нейросеть AiRacer (видит только то, что водитель), «Новая трасса» по коду - генератор с проверкой ботом и нейросетью | 118 + 11 в node | 8 / 7 / 7 |
 | `space_shooter` | Космический стрелок: волны врагов и астероидов, бонусы, рекорд | 12 | 8 / 7 / 5 |
 | `mario` | «Прыг-скок»: платформер на два уровня со своим героем | 13 | 7 / 8 / 5 |
 | `jungle-strike` | «Огненные джунгли»: аркада-стрелялка с боссом | 11 | 7 / 7 / 6 |
@@ -232,7 +231,7 @@ python -m pytest tests/py # программы py/ (183)
 
 | Библиотека | Где | Лицензия |
 |---|---|---|
-| three.js r149 | `web/{fps_1,horizon_drift_offline,minecraft_clone_3d_1,roblox-mini}/vendor/` | MIT |
+| three.js r149 | `web/{fps_1,minecraft_clone_3d_1,roblox-mini}/vendor/` | MIT |
 | CodeMirror 5.65.21 | `web/python_ide/vendor/codemirror/` | MIT |
 | Pyodide 0.29.5 (Python 3.13.2) | `web/python_ide/vendor/pyodide/` (им же пользуется `web/compiler`) | MPL-2.0; стандартная библиотека Python - PSF |
 | YoWASP Clang 22 (Clang, LLD, wasi-libc, libc++) | `web/compiler/vendor/clang/` | Apache-2.0 WITH LLVM-exception; wasi-libc - Apache-2.0/MIT; YoWASP - ISC |
