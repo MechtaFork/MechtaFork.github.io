@@ -2,13 +2,13 @@
 
 [English](README.md) · **Русский**
 
-**[▶ Открыть Хаб в браузере](https://alexalesha.github.io/)** (GitHub Pages); программа для
-Windows - в [выпусках](https://github.com/ALEXalesha/ALEXalesha.github.io/releases).
+**[▶ Открыть Хаб в браузере](https://mechtafork.github.io/)** (GitHub Pages); программа для
+Windows - в [выпусках](https://github.com/MechtaFork/MechtaFork.github.io/releases).
 
 Сборник небольших проектов, приведённых в порядок, и **«Хаб»**: приложение и страница, где игры,
 программы и демо систем этого сборника открываются во вкладках одного окна. До версии 1.1.0
 он назывался «Игротека»; настройки, рекорды и сохранения после переименования на месте.
-Браузерная версия - корневой сайт https://alexalesha.github.io/.
+Браузерная версия - корневой сайт https://mechtafork.github.io/.
 
 - `web/` - 23 самостоятельные страницы HTML: игры, программы, демо оболочек. Каждая
   открывается двойным щелчком по `index.html` и работает без интернета.
@@ -38,10 +38,10 @@ Windows - в [выпусках](https://github.com/ALEXalesha/ALEXalesha.github.
   игра, и работает без сети. От «Скорости печати» в приложение попадает только её страница
   (своя оболочка Electron и инструменты лежат рядом); «Компилятор» идёт со своими движками и
   Python из `web/python_ide` (около 80 МБ) и в «Хаб одним файлом» не входит.
-  «Калибровка» живёт в своём репозитории ([сайт](https://alexalesha.github.io/Calibrate3dPrinter/));
+  «Калибровка» живёт в своём репозитории ([сайт](https://mechtafork.github.io/Calibrate3dPrinter/));
   `web/calibrate3dprinter` - копия её папки `web/`, версия <!--calib-ver-->1.0.0<!--/calib-ver-->,
   обновляется командой `node tools/sync-calibrate.js [папка]` (или `CALIBRATE_DIR`).
-  Калькуляторы - из репозитория Calculators ([CalculatorPro](https://github.com/ALEXalesha/CalculatorPro)):
+  Калькуляторы - из репозитория Calculators ([CalculatorPro](https://github.com/MechtaFork/CalculatorPro)):
   копии `calcpro-glass/src` и `ios-calculator/src`, версия <!--calc-ver-->1.6.0<!--/calc-ver-->,
   обновляются командой `node tools/sync-calculators.js [папка]` (или `CALCULATORS_DIR`); во вкладке
   у них нет кнопок окна, и они стоят посередине. Третий калькулятор оттуда, Calc Pro на C# и WPF, -
@@ -185,7 +185,7 @@ python -m pytest tests/py # программы py/ (183)
 | `jungle-strike` | «Огненные джунгли»: аркада-стрелялка с боссом | 11 | 7 / 7 / 6 |
 | `minecraft_clone_3d_1` | «Кубический мир»: песочница из кубов, постройки сохраняются | 11 | 7 / 7 / 6 |
 | `dino` | «Дино-бег»: бег с прыжками через кактусы и птиц | 11 | 6 / 8 / 3 |
-| `rail-runner` | «Бег по рельсам»: бег по трём путям в 3D от поездов через пять районов - 6 персонажей, магазин, задания, реактивный ранец и обучение. Свой репозиторий [RailRunner](https://github.com/ALEXalesha/RailRunner), здесь копия его `web/`, версия <!--rail-ver-->2.0.3<!--/rail-ver-->, обновляется `node tools/sync-railrunner.js [папка]` (или `RAILRUNNER_DIR`) | в RailRunner | пока без разбора |
+| `rail-runner` | «Бег по рельсам»: бег по трём путям в 3D от поездов через пять районов - 6 персонажей, магазин, задания, реактивный ранец и обучение. Свой репозиторий [RailRunner](https://github.com/MechtaFork/RailRunner), здесь копия его `web/`, версия <!--rail-ver-->2.0.3<!--/rail-ver-->, обновляется `node tools/sync-railrunner.js [папка]` (или `RAILRUNNER_DIR`) | в RailRunner | пока без разбора |
 | `flappy-wings` | «Летучая птичка»: пролети между колоннами, один файл; фан-игра, не связана с правообладателями известных игр жанра | 25 | пока без разбора |
 | `fps_1` | «Операция: Периметр»: тактический шутер от первого лица, раунды против ботов | 10 | 6 / 7 / 4 |
 | `roblox-mini` | «Блоксити»: город площадок - выбирай место и наряжай своего героя | 10 | 5 / 7 / 4 |
@@ -195,11 +195,11 @@ python -m pytest tests/py # программы py/ (183)
 | Папка | Что это | Своих законов | Оценка |
 |---|---|---|---|
 | `writing-speed` | «Скорость печати»: тест печати - время, слова, тексты, свой текст, дзен; шесть языков и код; WPM/CPM, точность, ровность, ошибки по клавишам, рекорды. Ещё и отдельная программа на Electron (`web/writing-speed/electron`) | 91 | пока без разбора |
-| `media-player` | Медиаплеер: 12 своих мелодий из генератора песен (Web Audio, ничего не скачивается), ваши файлы (звук и видео), плейлист, перемешивание и повтор, скорость, эквалайзер 10 полос, 3 вида визуализации, мини-режим, Media Session, пять тем Paint, RU/EN. Есть и отдельной программой на Electron (`web/media-player/electron`) и отдельным репозиторием: [MediaPlayer](https://github.com/ALEXalesha/MediaPlayer) | 45 (+23 мутанта) | ещё не оценён |
-| `files-manager` | Файловый менеджер: дерево папок, плитки/список/таблица, вкладки, две панели, поиск по маске, просмотр картинок, текста, кода, аудио, видео, PDF, горячие клавиши Проводника, пять тем Paint, RU/EN. В браузере - демо-диск в IndexedDB или настоящие папки через File System Access API. Есть и отдельной программой на Electron (`web/files-manager/electron`, диск через IPC, удаление только в Корзину) и отдельным репозиторием: [FilesManager](https://github.com/ALEXalesha/FilesManager) | 9 (+13 мутантов, +1 Electron) | ещё не оценён |
-| `compiler` | Компилятор: C, C++ (Clang 22 → WebAssembly), Python, JavaScript, TypeScript, Lua, Ruby и SQL в браузере; предел времени, «Стоп», ввод stdin и ввод по ходу программы, ошибки на своей строке, пять тем Paint, RU/EN. Есть и отдельным репозиторием: [Compiler](https://github.com/ALEXalesha/Compiler) | 33 (+27 мутантов) | ещё не оценён |
+| `media-player` | Медиаплеер: 12 своих мелодий из генератора песен (Web Audio, ничего не скачивается), ваши файлы (звук и видео), плейлист, перемешивание и повтор, скорость, эквалайзер 10 полос, 3 вида визуализации, мини-режим, Media Session, пять тем Paint, RU/EN. Есть и отдельной программой на Electron (`web/media-player/electron`) и отдельным репозиторием: [MediaPlayer](https://github.com/MechtaFork/MediaPlayer) | 45 (+23 мутанта) | ещё не оценён |
+| `files-manager` | Файловый менеджер: дерево папок, плитки/список/таблица, вкладки, две панели, поиск по маске, просмотр картинок, текста, кода, аудио, видео, PDF, горячие клавиши Проводника, пять тем Paint, RU/EN. В браузере - демо-диск в IndexedDB или настоящие папки через File System Access API. Есть и отдельной программой на Electron (`web/files-manager/electron`, диск через IPC, удаление только в Корзину) и отдельным репозиторием: [FilesManager](https://github.com/MechtaFork/FilesManager) | 9 (+13 мутантов, +1 Electron) | ещё не оценён |
+| `compiler` | Компилятор: C, C++ (Clang 22 → WebAssembly), Python, JavaScript, TypeScript, Lua, Ruby и SQL в браузере; предел времени, «Стоп», ввод stdin и ввод по ходу программы, ошибки на своей строке, пять тем Paint, RU/EN. Есть и отдельным репозиторием: [Compiler](https://github.com/MechtaFork/Compiler) | 33 (+27 мутантов) | ещё не оценён |
 | `python_ide` | Python 3.13 без интернета: редактор, «Стоп», `input()`, файлы | 11 | 8 |
-| `calcpro-glass` | «Калькулятор Glass» (Calc Pro Glass): режимы Standard, Scientific, Fraction и Programmer (HEX, DEC, OCT, BIN), DEG/RAD/GRAD, память, история, пять тем Paint. Копия `calcpro-glass/src` из [CalculatorPro](https://github.com/ALEXalesha/CalculatorPro), `node tools/sync-calculators.js` | в Calculators (+1 в Хабе) | ещё не оценён |
+| `calcpro-glass` | «Калькулятор Glass» (Calc Pro Glass): режимы Standard, Scientific, Fraction и Programmer (HEX, DEC, OCT, BIN), DEG/RAD/GRAD, память, история, пять тем Paint. Копия `calcpro-glass/src` из [CalculatorPro](https://github.com/MechtaFork/CalculatorPro), `node tools/sync-calculators.js` | в Calculators (+1 в Хабе) | ещё не оценён |
 | `ios-calculator` | «Калькулятор iOS 26» (Calculator iOS 26): калькулятор в духе калькулятора iPhone - пошаговое вычисление, научная панель, история, пять тем Paint. Копия `ios-calculator/src` из того же репозитория | в Calculators (+1 в Хабе) | ещё не оценён |
 
 **Демо оболочек** (подробного разбора пока нет, проверяет только общий закон)

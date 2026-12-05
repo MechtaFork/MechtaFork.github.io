@@ -2,13 +2,13 @@
 
 **English** · [Русский](README.ru.md)
 
-**[▶ Open the Hub online](https://alexalesha.github.io/)** - the browser version (GitHub Pages);
-the Windows app is in [Releases](https://github.com/ALEXalesha/ALEXalesha.github.io/releases).
+**[▶ Open the Hub online](https://mechtafork.github.io/)** - the browser version (GitHub Pages);
+the Windows app is in [Releases](https://github.com/MechtaFork/MechtaFork.github.io/releases).
 
 A collection of small projects that have been fixed up, plus the **Hub** («Хаб»): a desktop app and a web page that open the games, programs
 and system demos of this collection in tabs of one window. Until version 1.1.0 it was
 called Igroteka («Игротека», "game library"); settings, records and saves stay after the
-rename. The browser version is the root site https://alexalesha.github.io/.
+rename. The browser version is the root site https://mechtafork.github.io/.
 
 - `web/` - 23 standalone HTML pages: games, tools and desktop-shell demos. Each opens
   with a double click on `index.html` and works offline.
@@ -40,10 +40,10 @@ concepts and are not affiliated with any rights holders.
   the app (its own Electron shell and tools stay next to it); the Compiler goes in with its
   engines and the Python of `web/python_ide` (about 80 MB) and is not part of the one-file
   Hub. Calibrate 3D Printer lives in its own repository
-  ([site](https://alexalesha.github.io/Calibrate3dPrinter/)); `web/calibrate3dprinter` is a
+  ([site](https://mechtafork.github.io/Calibrate3dPrinter/)); `web/calibrate3dprinter` is a
   copy of its `web/` folder, version <!--calib-ver-->1.0.0<!--/calib-ver-->, refreshed with
   `node tools/sync-calibrate.js [folder]` (or `CALIBRATE_DIR`). The calculators come from the
-  Calculators repository ([CalculatorPro](https://github.com/ALEXalesha/CalculatorPro)): copies of
+  Calculators repository ([CalculatorPro](https://github.com/MechtaFork/CalculatorPro)): copies of
   `calcpro-glass/src` and `ios-calculator/src`, version <!--calc-ver-->1.6.0<!--/calc-ver-->,
   refreshed with `node tools/sync-calculators.js [folder]` (or `CALCULATORS_DIR`); in a tab they
   have no window buttons and stand in the middle. The third calculator there, Calc Pro on C# and
@@ -185,7 +185,7 @@ and [docs/audit/apps.md](docs/audit/apps.md). Scores are after the fixes.
 | `jungle-strike` | Fire Jungle: a run-and-gun arcade with a boss | 11 | 7 / 7 / 6 |
 | `minecraft_clone_3d_1` | Cube World: a voxel sandbox, builds are saved | 11 | 7 / 7 / 6 |
 | `dino` | Dino Run: jump over cacti and duck under birds | 11 | 6 / 8 / 3 |
-| `rail-runner` | RailRunner («Бег по рельсам»): run along three tracks in 3D away from trains through five districts - 6 characters, a shop, missions, a jetpack and a tutorial. Its own repository [RailRunner](https://github.com/ALEXalesha/RailRunner); this is a copy of its `web/`, version <!--rail-ver-->2.0.3<!--/rail-ver-->, refreshed with `node tools/sync-railrunner.js [folder]` (or `RAILRUNNER_DIR`) | in RailRunner | not reviewed yet |
+| `rail-runner` | RailRunner («Бег по рельсам»): run along three tracks in 3D away from trains through five districts - 6 characters, a shop, missions, a jetpack and a tutorial. Its own repository [RailRunner](https://github.com/MechtaFork/RailRunner); this is a copy of its `web/`, version <!--rail-ver-->2.0.3<!--/rail-ver-->, refreshed with `node tools/sync-railrunner.js [folder]` (or `RAILRUNNER_DIR`) | in RailRunner | not reviewed yet |
 | `flappy-wings` | Flappy Wings: fly between columns, one file, a fan game not affiliated with the rights holders of the genre's known games | 25 | not reviewed yet |
 | `fps_1` | Operation: Perimeter: a first-person tactical shooter, rounds against bots | 10 | 6 / 7 / 4 |
 | `roblox-mini` | Blockcity: a city of places - pick one and dress up your hero | 10 | 5 / 7 / 4 |
@@ -195,11 +195,11 @@ and [docs/audit/apps.md](docs/audit/apps.md). Scores are after the fixes.
 | Folder | What it is | Own laws | Score |
 |---|---|---|---|
 | `writing-speed` | WritingSpeed: typing speed test - time, words, texts, custom text, zen; six languages and code; WPM/CPM, accuracy, consistency, mistakes by key, records. Also a separate Electron app (`web/writing-speed/electron`) | 91 | not reviewed yet |
-| `media-player` | MediaPlayer: 12 own songs from a song generator (Web Audio, nothing downloaded), your files (audio and video), playlist, shuffle/repeat, speed, 10-band equalizer, 3 visualizers, mini mode, Media Session, five Paint themes, RU/EN. Also a separate Electron app (`web/media-player/electron`) and a standalone repository: [MediaPlayer](https://github.com/ALEXalesha/MediaPlayer) | 45 (+23 mutants) | not reviewed yet |
-| `files-manager` | FilesManager: a file explorer - folder tree, tiles/list/table, tabs, two panels, wildcard search, preview of images, text, code, audio, video, PDF, Windows Explorer hotkeys, five Paint themes, RU/EN. In the browser: a demo disk in IndexedDB or real folders through the File System Access API. Also a separate Electron app (`web/files-manager/electron`, disk work over IPC, delete only to the Recycle Bin) and a standalone repository: [FilesManager](https://github.com/ALEXalesha/FilesManager) | 9 (+13 mutants, +1 Electron) | not reviewed yet |
-| `compiler` | Compiler: C, C++ (Clang 22 → WebAssembly), Python, JavaScript, TypeScript, Lua, Ruby and SQL in the browser; time limit, Stop, stdin and typing input while the program runs, errors on their line, five Paint themes, RU/EN. Also a standalone repository: [Compiler](https://github.com/ALEXalesha/Compiler) | 33 (+27 mutants) | not reviewed yet |
+| `media-player` | MediaPlayer: 12 own songs from a song generator (Web Audio, nothing downloaded), your files (audio and video), playlist, shuffle/repeat, speed, 10-band equalizer, 3 visualizers, mini mode, Media Session, five Paint themes, RU/EN. Also a separate Electron app (`web/media-player/electron`) and a standalone repository: [MediaPlayer](https://github.com/MechtaFork/MediaPlayer) | 45 (+23 mutants) | not reviewed yet |
+| `files-manager` | FilesManager: a file explorer - folder tree, tiles/list/table, tabs, two panels, wildcard search, preview of images, text, code, audio, video, PDF, Windows Explorer hotkeys, five Paint themes, RU/EN. In the browser: a demo disk in IndexedDB or real folders through the File System Access API. Also a separate Electron app (`web/files-manager/electron`, disk work over IPC, delete only to the Recycle Bin) and a standalone repository: [FilesManager](https://github.com/MechtaFork/FilesManager) | 9 (+13 mutants, +1 Electron) | not reviewed yet |
+| `compiler` | Compiler: C, C++ (Clang 22 → WebAssembly), Python, JavaScript, TypeScript, Lua, Ruby and SQL in the browser; time limit, Stop, stdin and typing input while the program runs, errors on their line, five Paint themes, RU/EN. Also a standalone repository: [Compiler](https://github.com/MechtaFork/Compiler) | 33 (+27 mutants) | not reviewed yet |
 | `python_ide` | Offline Python 3.13: editor, Stop, `input()`, files | 11 | 8 |
-| `calcpro-glass` | Calc Pro Glass («Калькулятор Glass»): Standard, Scientific, Fraction and Programmer (HEX, DEC, OCT, BIN) modes, DEG/RAD/GRAD, memory, history, five Paint themes. A copy of `calcpro-glass/src` from [CalculatorPro](https://github.com/ALEXalesha/CalculatorPro), `node tools/sync-calculators.js` | in Calculators (+1 Hub) | not reviewed yet |
+| `calcpro-glass` | Calc Pro Glass («Калькулятор Glass»): Standard, Scientific, Fraction and Programmer (HEX, DEC, OCT, BIN) modes, DEG/RAD/GRAD, memory, history, five Paint themes. A copy of `calcpro-glass/src` from [CalculatorPro](https://github.com/MechtaFork/CalculatorPro), `node tools/sync-calculators.js` | in Calculators (+1 Hub) | not reviewed yet |
 | `ios-calculator` | Calculator iOS 26 («Калькулятор iOS 26»): a calculator in the style of the iPhone one - step-by-step evaluation, scientific panel, history, five Paint themes. A copy of `ios-calculator/src` from the same repository | in Calculators (+1 Hub) | not reviewed yet |
 
 **Desktop-shell demos** (no detailed review yet, only the common law)

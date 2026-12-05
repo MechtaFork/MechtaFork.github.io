@@ -48,7 +48,7 @@ function main() {
   }
   fs.writeFileSync(path.join(OUT, 'SOURCE.txt'),
     `Calibrate 3D Printer ${version} (commit ${commit})\n` +
-    'https://github.com/ALEXalesha/Calibrate3dPrinter - folder web/ as is, plus <meta name="application-name">.\n' +
+    'https://github.com/MechtaFork/Calibrate3dPrinter - folder web/ as is, plus <meta name="application-name">.\n' +
     'Do not edit here: fix it in Calibrate3dPrinter and run node tools/sync-calibrate.js.\n');
   written.add('SOURCE.txt');
 

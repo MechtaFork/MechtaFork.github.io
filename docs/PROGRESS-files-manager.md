@@ -21,9 +21,9 @@
 ## Выпуск 1.0.0 (11.10, вечер)
 - publish-web f0c5658 (publish/FilesManager: config.sh, overlay - README EN/RU, CHANGELOG, package.json, законы страницы и программы,
   .gitea/workflows/ci.yml runs-on: windows - только законы страницы, ELECTRON_SKIP_BINARY_DOWNLOAD; tools/screenshots.js, 4 кадра).
-- GitHub ALEXalesha/FilesManager main 4f47aed (заглушка «Initial commit» заменена), описание, темы, Pages
-  https://alexalesha.github.io/FilesManager/ (200), выпуск v1.0.0 (Setup + Portable). Зеркало с GitHub проверено: личного нет.
-- Gitea ALEXaloysha/FilesManager: тот же опубликованный main + выпуск v1.0.0 (id 67, Setup + Portable).
+- GitHub MechtaFork/FilesManager main 4f47aed (заглушка «Initial commit» заменена), описание, темы, Pages
+  https://mechtafork.github.io/FilesManager/ (200), выпуск v1.0.0 (Setup + Portable). Зеркало с GitHub проверено: личного нет.
+- Gitea MechtaFork/FilesManager: тот же опубликованный main + выпуск v1.0.0 (id 67, Setup + Portable).
 - Законы страницы на выделенной копии: 2/2 зелёные. InstallAll 988cba0 (169 проверок), профиль fe5ac42, каталог проектов (mem e180fa1),
   строка в README GameRoom (EN/RU).
 

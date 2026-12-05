@@ -89,7 +89,7 @@ function syncOne(app, commit) {
   }
   fs.writeFileSync(path.join(OUT, 'SOURCE.txt'),
     `${app.product} ${version} (Calculators, commit ${commit})\n` +
-    `https://github.com/ALEXalesha/CalculatorPro - folder ${prefix} as is, plus <meta name="application-name">,\n` +
+    `https://github.com/MechtaFork/CalculatorPro - folder ${prefix} as is, plus <meta name="application-name">,\n` +
     '<style id="hub-embed"> (no window buttons in a tab, centred) and its own theme key in theme.js.\n' +
     'Do not edit here: fix it in Calculators and run node tools/sync-calculators.js.\n');
   written.add('SOURCE.txt');

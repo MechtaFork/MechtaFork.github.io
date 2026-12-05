@@ -6,7 +6,7 @@
 // may give a SharedArrayBuffer to the program's worker: the program waits for a line typed in the
 // output (input while it runs), as in the Compiler on its own site and in the app.
 //
-// The Hub is the root site (https://alexalesha.github.io/): the scope of this worker covers the
+// The Hub is the root site (https://mechtafork.github.io/): the scope of this worker covers the
 // other sites of the same address too (/PaintPro/, /Compiler/, ...). Those are left alone: only
 // the Hub's own files (the page, web/, app/) get the headers, every other request goes to the
 // network untouched.

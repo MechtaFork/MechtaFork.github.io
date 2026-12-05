@@ -4,14 +4,14 @@
   "version": "1.0.4",
   "description": "MediaPlayer - offline music player: 12 own synthesized songs, your files, playlist, 10-band equalizer, visualizer",
   "main": "main.js",
-  "author": "ALEXalesha",
+  "author": "MechtaFork",
   "license": "MIT",
-  "homepage": "https://alexalesha.github.io/MediaPlayer/",
+  "homepage": "https://mechtafork.github.io/MediaPlayer/",
   "private": true,
   "build": {
     "appId": "com.alexalesha.mediaplayer",
     "productName": "MediaPlayer",
-    "copyright": "Copyright (c) 2026 ALEXalesha",
+    "copyright": "Copyright (c) 2026 MechtaFork",
     "electronVersion": "44.4.5",
     "directories": {
       "output": "dist",

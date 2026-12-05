@@ -322,7 +322,7 @@
   9 laws in `tests/web/compiler-input.spec.js` and one in `tests-app/programs.spec.js`;
   7 new mutants in `tests/web/compiler-mutate.js` (18 in all, all killed).
 - "Programs" gets a third card, Calibrate 3D Printer: a link to
-  https://alexalesha.github.io/Calibrate3dPrinter/ (its own repository, no code copied). The new
+  https://mechtafork.github.io/Calibrate3dPrinter/ (its own repository, no code copied). The new
   `url` field of `PROGRAMS`: the browser page opens the site in a new tab, the app in the system
   browser (no question - the address comes from the table), no tab, no storage, not in the
   clear-data list; card picture shot from the site by `npm run thumbs`.
@@ -336,7 +336,7 @@
   are packed (gzip + base64 in `<script>` files, `vendor/make-packs.js`) and load when their
   language is first used; the page works from disk. Not in the one-file Igroteka
   (`single: false`). 18 laws in `tests/web/compiler.spec.js`, 11 mutants in
-  `tests/web/compiler-mutate.js`. Also published on its own as ALEXalesha/Compiler.
+  `tests/web/compiler-mutate.js`. Also published on its own as MechtaFork/Compiler.
 - New program: WritingSpeed («Скорость печати», `web/writing-speed`), a typing speed
   test in one HTML page: time (15/30/60/120 s), words (10/25/50/100), quotes, custom text
   and zen; Russian, Ukrainian, English, German, French, Spanish and JS/Python code; the
@@ -476,7 +476,7 @@
   и один в `tests-app/programs.spec.js`; 7 новых мутантов в `tests/web/compiler-mutate.js` (всего 18,
   все убиты).
 - В «Программах» третья карточка - «Калибровка 3D-принтера»: ссылка на
-  https://alexalesha.github.io/Calibrate3dPrinter/ (свой репозиторий, код не копируется). Новое
+  https://mechtafork.github.io/Calibrate3dPrinter/ (свой репозиторий, код не копируется). Новое
   поле `url` в `PROGRAMS`: браузерная страница открывает сайт в новой вкладке, приложение - в
   системном браузере (без вопроса - адрес из таблицы), без вкладки и хранилища, в списке очистки
   данных её нет; картинка карточки снята с сайта командой `npm run thumbs`.
@@ -491,7 +491,7 @@
   `vendor/make-packs.js`) и грузятся при первом выборе языка; страница работает с диска.
   В «Игротеку одним файлом» не входит (`single: false`). 18 законов в
   `tests/web/compiler.spec.js`, 11 мутантов в `tests/web/compiler-mutate.js`. Выложен и
-  отдельным репозиторием ALEXalesha/Compiler.
+  отдельным репозиторием MechtaFork/Compiler.
 - Новая программа: «Скорость печати» / WritingSpeed (`web/writing-speed`), тест скорости
   печати одной страницей HTML: время (15/30/60/120 с), слова (10/25/50/100), цитаты, свой
   текст и дзен; русский, украинский, английский, немецкий, французский, испанский и код

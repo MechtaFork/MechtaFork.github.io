@@ -47,7 +47,7 @@ function main() {
   }
   fs.writeFileSync(path.join(OUT, 'SOURCE.txt'),
     `RailRunner ${version} (commit ${commit})\n` +
-    'https://github.com/ALEXalesha/RailRunner - folder web/ as is.\n' +
+    'https://github.com/MechtaFork/RailRunner - folder web/ as is.\n' +
     'Do not edit here: fix it in RailRunner and run node tools/sync-railrunner.js.\n');
   written.add('SOURCE.txt');
 

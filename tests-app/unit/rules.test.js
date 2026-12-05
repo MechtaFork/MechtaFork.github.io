@@ -189,7 +189,7 @@ test('программы: страница и картинка есть, ход�
   }
   // программа со своим сайтом (только с external: true): https-адрес, своей папки в web/ нет, хранилища нет, картинка карточки есть
   for (const p of progs.filter((x) => x.link)) {
-    assert.match(p.url, /^https:\/\/alexalesha\.github\.io\/[\w-]+\/$/, p.id);
+    assert.match(p.url, /^https:\/\/mechtafork\.github\.io\/[\w-]+\/$/, p.id);
     assert.ok(!fs.existsSync(path.join(ROOT, 'web', p.id)), 'папка web/' + p.id + ' не нужна');
     assert.deepEqual(p.storage, []);
     assert.ok(fs.existsSync(path.join(ROOT, 'app', 'assets', 'thumbs', p.id + '.jpg')), 'нет картинки ' + p.id);
